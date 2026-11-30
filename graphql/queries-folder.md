@@ -1,9 +1,6 @@
 # folder
 
-
-
 Fetch a single folder by its unique identifier.
-
 
 ```graphql
 folder(
@@ -11,25 +8,19 @@ folder(
 ): Folder
 ```
 
-
 ### Arguments
 
-#### `folder.id` · [`ID!`](./scalars-id.md) **non-null** **scalar** 
+#### `folder.id` · [`ID!`](./scalars-id.md) **non-null** **scalar**
+
 The unique identifier of the folder to retrieve.
-
-
-
 
 ### Type
 
-#### [`Folder`](./objects-folder.md) **object** 
+#### [`Folder`](./objects-folder.md) **object**
+
 A virtual folder used to organize workspace resources.
 
-
-
-
 ### Example
-
 
 ```graphql
 query GetFolder($id: ID!) {
