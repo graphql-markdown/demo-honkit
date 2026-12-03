@@ -18,10 +18,7 @@ const pages = [
 
 // Element screenshots are stitched while scrolling, so the sticky book header
 // and the footer would be painted over the content. Hide them for those shots.
-const hideChrome = [
-  ".book-header, .gqlmd-footer { display: none !important; }",
-  ".markdown-section .on-this-page { position: static !important; }",
-].join("\n");
+const hideChrome = ".book-header, .gqlmd-footer { display: none !important; }";
 
 // HonKit's night theme is not tied to prefers-color-scheme: the font settings
 // plugin persists its state in localStorage (`:fontState`, empty base key) and
