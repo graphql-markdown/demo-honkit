@@ -178,10 +178,7 @@ const formatMDXAdmonition = (admonition, meta) => {
     admonition.title?.toLowerCase() === "deprecated" && admonition.text
       ? linkEntities(admonition.text)
       : admonition.text;
-  // The preset quotes only the first line: trim the leading blank lines and
-  // quote every line, so the whole reason stays inside the callout.
-  const quoted = text?.trim().replaceAll("\n", "\n> ");
-  return preset.formatMDXAdmonition({ ...admonition, text: quoted }, meta);
+  return preset.formatMDXAdmonition({ ...admonition, text }, meta);
 };
 
 // Public URL of the generated pages' folder (site URL + base path + baseURL)
