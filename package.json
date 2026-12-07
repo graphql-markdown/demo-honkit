@@ -29,7 +29,7 @@
   "devDependencies": {
     "@argos-ci/playwright": "^7.10.3",
     "@playwright/test": "^1.65.2",
-    "honkit": "^7.0.1",
+    "honkit": "^7.3.0",
     "serve": "^14.2.7"
   }
 }
